@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shampoo & Conditioner Products — Ingredients and Selection Guide</title>
+<style>
+  :root{
+    --fg:#111; --bg:#fff; --muted:#555; --border:#dcdcdc;
+    --p1:#E7F2FF; --p2:#FFF7D9; --p3:#F2E9FF; --p4:#EAF7F1; --p5:#FFECEE; --p6:#F1F5E8;
+    --radius:14px; --gap:14px; --accent:#9fbcd4;
+  }
+  body{margin:0; background:var(--bg); color:var(--fg); font-family:Perpetua, Georgia, serif; line-height:1.6;}
+  h1,h2,h3{font-family:"Alta-Regular", Georgia, serif; font-weight:400; margin:0 0 6px 0;}
+  .wrap{width:min(1050px,100%); margin:auto; padding:16px; display:grid; gap:var(--gap);}
+  .panel{border:1px solid var(--border); border-radius:var(--radius); background:#fff; padding:14px;}
+  .muted{color:var(--muted); font-size:14px;}
+  .tabs{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:10px;}
+  .tab{padding:8px 12px; border-radius:999px; border:1px solid var(--border); background:#fafafa; cursor:pointer; font-size:14px;}
+  .tab.active{background:#fff; border-color:var(--accent);}
+  .view{display:none;} .view.active{display:block;}
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:var(--gap);}
+  .card{border:1px solid var(--border); border-radius:var(--radius); padding:12px; background:var(--p1);}
+  .card.p2{background:var(--p2);} .card.p3{background:var(--p3);} .card.p4{background:var(--p4);} .card.p5{background:var(--p5);} .card.p6{background:var(--p6);}
+  details{background:#fff; border:1px solid var(--border); border-radius:12px; padding:10px 12px; margin:8px 0;}
+  summary{cursor:pointer; font-weight:600;}
+  .picker{display:flex; flex-wrap:wrap; gap:8px; align-items:center;}
+  select{padding:6px 8px; border-radius:10px; border:1px solid var(--border); font:inherit;}
+  .btn{background:#111; color:#fff; border:0; border-radius:12px; padding:8px 12px; cursor:pointer; font:inherit;}
+  .pill{display:inline-block; margin:6px 6px 0 0; padding:6px 10px; border:1px solid var(--border); border-radius:999px; background:#fff; font-size:13px;}
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:12px;}
+  @media(max-width:900px){.grid2{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="panel">
+    <h1>Shampoo & Conditioning Products</h1>
+    <p class="muted">For hairdressing apprentices — what products contain, how they work, and what to use (and avoid) for Normal, Dandruff, Dry and Oily hair/scalp.</p>
+  </header>
+
+  <section class="panel">
+    <div class="tabs">
+      <div class="tab active" data-target="#v-ingredients">What’s Inside</div>
+      <div class="tab" data-target="#v-shampoo">Shampoo Types</div>
+      <div class="tab" data-target="#v-conditioner">Conditioner Types</div>
+      <div class="tab" data-target="#v-selector">Hair/Scalp Selector</div>
+      <div class="tab" data-target="#v-quiz">Quick Quiz</div>
+    </div>
+
+    <div id="v-ingredients" class="view active">
+      <div class="cards">
+        <div class="card p1">
+          <h3>Shampoo: core ingredient families</h3>
+          <details open><summary>Surfactants (cleansers)</summary>
+            <p><strong>What they do:</strong> lift oil and dirt so it can rinse away.</p>
+            <p><strong>Rationale:</strong> stronger surfactants clean more deeply but can feel drying on already-dry hair/scalp.</p>
+          </details>
+          <details><summary>Conditioning agents</summary>
+            <p><strong>What they do:</strong> reduce static and improve softness (light “conditioning” in many shampoos).</p>
+            <p><strong>Rationale:</strong> helpful for frizz but too much can weigh fine/oily hair down.</p>
+          </details>
+          <details><summary>Humectants</summary>
+            <p><strong>What they do:</strong> attract and hold moisture.</p>
+            <p><strong>Rationale:</strong> useful for dry hair; may feel heavy if the scalp is very oily.</p>
+          </details>
+          <details><summary>Actives (scalp-focused)</summary>
+            <p><strong>What they do:</strong> target issues like dandruff or irritation.</p>
+            <p><strong>Rationale:</strong> choose these when the scalp needs treatment, not just cosmetic cleansing.</p>
+          </details>
+        </div>
+
+        <div class="card p4">
+          <h3>Conditioner: core ingredient families</h3>
+          <details open><summary>Emollients (softeners)</summary>
+            <p><strong>What they do:</strong> smooth the cuticle and improve manageability.</p>
+            <p><strong>Rationale:</strong> richer emollients suit dry/coarse hair; can flatten fine hair if overused.</p>
+          </details>
+          <details><summary>Proteins (strength support)</summary>
+            <p><strong>What they do:</strong> help reinforce hair feel and reduce breakage appearance.</p>
+            <p><strong>Rationale:</strong> useful for damaged hair; too much can feel stiff on some hair types.</p>
+          </details>
+          <details><summary>Silicones (slip & shine)</summary>
+            <p><strong>What they do:</strong> create smooth slip for detangling and shine.</p>
+            <p><strong>Rationale:</strong> great for frizz control; may build up on some hair types if not clarified periodically.</p>
+          </details>
+          <details><summary>Film-formers & anti-static</summary>
+            <p><strong>What they do:</strong> reduce flyaways and improve combing.</p>
+            <p><strong>Rationale:</strong> helps with manageability; balance is important for fine hair.</p>
+          </details>
+        </div>
+
+        <div class="card p2">
+          <h3>Professional decision rule</h3>
+          <p><strong>Shampoo is primarily for the scalp.</strong> Conditioner is primarily for the mid-lengths and ends.</p>
+          <p class="muted"><strong>Rationale:</strong> The scalp produces oil; lengths need protection and smoothing. Heavy conditioner on scalp can worsen oiliness and build-up.</p>
+          <span class="pill">Scalp issue → treat at scalp</span>
+          <span class="pill">Dry ends → treat lengths</span>
+          <span class="pill">Fine/oily → keep conditioning light</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="v-shampoo" class="view">
+      <div class="cards">
+        <div class="card p1">
+          <h3>Normal / balanced scalp</h3>
+          <p><strong>Use:</strong> gentle daily or balancing shampoo.</p>
+          <p class="muted"><strong>Rationale:</strong> maintains cleanliness without stripping natural oils.</p>
+          <p><strong>Avoid:</strong> very strong clarifying shampoos daily.</p>
+          <p class="muted"><strong>Why avoid:</strong> can cause dryness/irritation and trigger oil rebound.</p>
+        </div>
+        <div class="card p5">
+          <h3>Dandruff / flaking scalp</h3>
+          <p><strong>Use:</strong> anti-dandruff / scalp treatment shampoo as per salon policy and manufacturer guidance.</p>
+          <p class="muted"><strong>Rationale:</strong> targeted actives reduce flaking and irritation when used correctly.</p>
+          <p><strong>Avoid:</strong> heavy oils on the scalp as a “fix”.</p>
+          <p class="muted"><strong>Why avoid:</strong> can worsen build-up and may not address the underlying scalp cause.</p>
+        </div>
+        <div class="card p4">
+          <h3>Dry scalp / dry hair</h3>
+          <p><strong>Use:</strong> hydrating, soothing shampoo; mild cleansers; moisture-supporting formulas.</p>
+          <p class="muted"><strong>Rationale:</strong> reduces stripping and supports comfort.</p>
+          <p><strong>Avoid:</strong> strong clarifiers or frequent high-foam deep cleansers.</p>
+          <p class="muted"><strong>Why avoid:</strong> can increase tightness and dryness.</p>
+        </div>
+        <div class="card p2">
+          <h3>Oily scalp / greasy roots</h3>
+          <p><strong>Use:</strong> balancing or gentle clarifying shampoo (frequency based on need).</p>
+          <p class="muted"><strong>Rationale:</strong> removes excess sebum and residue without over-irritating.</p>
+          <p><strong>Avoid:</strong> very rich “oil” shampoos or over-conditioning at roots.</p>
+          <p class="muted"><strong>Why avoid:</strong> can weigh hair down and worsen greasiness.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="v-conditioner" class="view">
+      <div class="cards">
+        <div class="card p3">
+          <h3>Normal hair</h3>
+          <p><strong>Use:</strong> light daily conditioner on mid-lengths and ends.</p>
+          <p class="muted"><strong>Rationale:</strong> prevents tangling without heaviness.</p>
+          <p><strong>Avoid:</strong> applying rich masks to the scalp.</p>
+        </div>
+        <div class="card p5">
+          <h3>Dandruff / flaking scalp</h3>
+          <p><strong>Use:</strong> lightweight conditioner on lengths only; scalp-friendly options if required.</p>
+          <p class="muted"><strong>Rationale:</strong> keeps hair manageable without adding scalp build-up.</p>
+          <p><strong>Avoid:</strong> heavy conditioning at roots.</p>
+        </div>
+        <div class="card p4">
+          <h3>Dry hair / dry scalp</h3>
+          <p><strong>Use:</strong> richer conditioner or mask on lengths; consider leave-in if policy allows.</p>
+          <p class="muted"><strong>Rationale:</strong> improves softness, reduces breakage and supports moisture.</p>
+          <p><strong>Avoid:</strong> only very light conditioner if hair is very dry.</p>
+        </div>
+        <div class="card p2">
+          <h3>Oily hair</h3>
+          <p><strong>Use:</strong> light conditioner, ends only; rinse thoroughly.</p>
+          <p class="muted"><strong>Rationale:</strong> prevents tangles while keeping roots lifted and clean.</p>
+          <p><strong>Avoid:</strong> frequent rich masks/silicone-heavy conditioners.</p>
+          <p class="muted"><strong>Why avoid:</strong> can lead to build-up and flat feel.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="v-selector" class="view">
+      <div class="cards">
+        <div class="card p1">
+          <h3>Hair/Scalp Selector</h3>
+          <p class="muted">Choose a type to see recommended shampoo + conditioner approach and what to avoid, with rationale.</p>
+          <div class="picker">
+            <label for="typeSel">Type</label>
+            <select id="typeSel">
+              <option value="normal">Normal / Balanced</option>
+              <option value="dandruff">Dandruff / Flaking</option>
+              <option value="dry">Dry</option>
+              <option value="oily">Oily</option>
+            </select>
+            <button class="btn" id="goBtn">Show guidance</button>
+          </div>
+          <div id="out" style="margin-top:10px;"></div>
+        </div>
+
+        <div class="card p6">
+          <h3>Application rules</h3>
+          <ul>
+            <li>Shampoo: focus on scalp; massage gently; avoid scratching.</li>
+            <li>Conditioner: mid-lengths/ends; keep off scalp unless indicated.</li>
+            <li>Rinse thoroughly: residue can mimic greasiness and cause irritation.</li>
+            <li>Adapt temperature and pressure to client comfort and scalp condition.</li>
+          </ul>
+          <p class="muted"><strong>Rationale:</strong> Many “product problems” are application or rinsing problems.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="v-quiz" class="view">
+      <div class="grid2">
+        <div class="card p3">
+          <h3>Quick quiz</h3>
+          <p><strong>Q1:</strong> Which hair type should avoid frequent strong clarifying shampoos?</p>
+          <button class="btn qbtn" data-q="1" data-a="correct">Dry hair/scalp</button>
+          <button class="btn qbtn" data-q="1" data-a="wrong">Oily scalp</button>
+          <button class="btn qbtn" data-q="1" data-a="wrong">Normal scalp</button>
+          <p id="q1" class="muted"></p>
+          <hr>
+          <p><strong>Q2:</strong> Where should conditioner be applied most of the time?</p>
+          <button class="btn qbtn" data-q="2" data-a="correct">Mid-lengths and ends</button>
+          <button class="btn qbtn" data-q="2" data-a="wrong">Directly on the scalp</button>
+          <button class="btn qbtn" data-q="2" data-a="wrong">Only on the roots</button>
+          <p id="q2" class="muted"></p>
+          <hr>
+          <p><strong>Q3:</strong> Dandruff shampoo is best described as…</p>
+          <button class="btn qbtn" data-q="3" data-a="correct">A scalp-focused shampoo with actives, used as directed</button>
+          <button class="btn qbtn" data-q="3" data-a="wrong">A cosmetic perfume shampoo</button>
+          <button class="btn qbtn" data-q="3" data-a="wrong">A conditioner substitute</button>
+          <p id="q3" class="muted"></p>
+        </div>
+
+        <div class="card p2">
+          <h3>Rationale quick-check</h3>
+          <details open><summary>Why “what not to use” matters</summary>
+            <p>Using the wrong product can worsen the scalp condition (e.g., stripping dry scalp, or weighing down oily hair). It can also confuse your assessment during consultation.</p>
+          </details>
+          <details><summary>Why treatment shampoos must be followed</summary>
+            <p>Actives need correct contact time and frequency. Overuse can irritate; underuse may not improve symptoms.</p>
+          </details>
+          <details><summary>When to refer</summary>
+            <p>If the scalp is broken, infected, weeping, swollen, or painful, stop and refer to a GP/pharmacist. Do not diagnose.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer class="muted" style="padding-bottom:10px;">
+    Interactive infographic · Shampoo & conditioner selection · Apprenticeship level · Brand-aligned styling
+  </footer>
+</div>
+
+<script>
+document.querySelectorAll('.tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+    tab.classList.add('active');
+    document.querySelector(tab.dataset.target).classList.add('active');
+  });
+});
+
+const data = {
+  normal: {
+    title: "Normal / Balanced",
+    shampoo: "Gentle daily or balancing shampoo.",
+    shampooWhy: "Maintains cleanliness without stripping natural oils.",
+    shampooAvoid: "Avoid very strong clarifying shampoos daily.",
+    shampooAvoidWhy: "Can dry the scalp and trigger oil rebound.",
+    cond: "Light daily conditioner on mid-lengths and ends.",
+    condWhy: "Prevents tangling without heaviness.",
+    condAvoid: "Avoid rich masks on the scalp.",
+    condAvoidWhy: "Can cause build-up and flatness."
+  },
+  dandruff: {
+    title: "Dandruff / Flaking",
+    shampoo: "Anti-dandruff (scalp treatment) shampoo, used as directed.",
+    shampooWhy: "Targeted actives help reduce flaking and irritation when used correctly.",
+    shampooAvoid: "Avoid heavy oils on the scalp as a ‘fix’.",
+    shampooAvoidWhy: "May worsen build-up and not address the scalp cause.",
+    cond: "Light conditioner on lengths; keep roots clean.",
+    condWhy: "Maintains manageability without increasing scalp residue.",
+    condAvoid: "Avoid heavy conditioning at roots.",
+    condAvoidWhy: "Can worsen build-up around the scalp."
+  },
+  dry: {
+    title: "Dry",
+    shampoo: "Hydrating, soothing shampoo with mild cleansers.",
+    shampooWhy: "Supports comfort and reduces stripping.",
+    shampooAvoid: "Avoid frequent strong clarifiers or high-foam deep cleansers.",
+    shampooAvoidWhy: "Can increase tightness and dryness.",
+    cond: "Richer conditioner or mask on mid-lengths/ends.",
+    condWhy: "Improves softness and reduces breakage risk.",
+    condAvoid: "Avoid only using very light conditioner if hair is very dry.",
+    condAvoidWhy: "May not provide enough smoothing and protection."
+  },
+  oily: {
+    title: "Oily",
+    shampoo: "Balancing shampoo; gentle clarifying when needed.",
+    shampooWhy: "Removes excess sebum and residue without over-irritating.",
+    shampooAvoid: "Avoid rich ‘oil’ shampoos and heavy formulas at the roots.",
+    shampooAvoidWhy: "Can worsen greasiness.",
+    cond: "Light conditioner, ends only; rinse thoroughly.",
+    condWhy: "Prevents tangles while keeping roots lifted.",
+    condAvoid: "Avoid frequent rich masks/silicone-heavy conditioners.",
+    condAvoidWhy: "Can lead to build-up and flat feel."
+  }
+};
+
+document.getElementById('goBtn').addEventListener('click', () => {
+  const k = document.getElementById('typeSel').value;
+  const d = data[k];
+  document.getElementById('out').innerHTML = `
+    <div class="card p4" style="margin-top:10px;">
+      <h3>${d.title}: Guidance + Rationale</h3>
+      <p><strong>Shampoo — use:</strong> ${d.shampoo}<br><span class="muted"><strong>Rationale:</strong> ${d.shampooWhy}</span></p>
+      <p><strong>Shampoo — avoid:</strong> ${d.shampooAvoid}<br><span class="muted"><strong>Rationale:</strong> ${d.shampooAvoidWhy}</span></p>
+      <hr>
+      <p><strong>Conditioner — use:</strong> ${d.cond}<br><span class="muted"><strong>Rationale:</strong> ${d.condWhy}</span></p>
+      <p><strong>Conditioner — avoid:</strong> ${d.condAvoid}<br><span class="muted"><strong>Rationale:</strong> ${d.condAvoidWhy}</span></p>
+    </div>`;
+});
+
+document.querySelectorAll('#v-quiz .qbtn').forEach(b => {
+  b.addEventListener('click', () => {
+    const q = b.dataset.q;
+    const a = b.dataset.a;
+    const out = document.getElementById('q' + q);
+    out.textContent = (a === 'correct')
+      ? "✅ Correct — good selection protects the scalp and improves results."
+      : "❌ Not quite — revisit the guidance and rationale.";
+  });
+});
+</script>
+</body>
+</html>
